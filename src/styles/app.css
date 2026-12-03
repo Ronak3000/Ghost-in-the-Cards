@@ -1,0 +1,295 @@
+/* Shared stylesheet: haunted classroom worksheet.
+   Warm paper, dark ink, one deep-plum accent. System fonts only, so there are no runtime network calls.
+   Contrast (WCAG): ink #1c1917 on paper #f7f4ec is about 14:1. Plum #5b2a6e on paper is about 8:1.
+   Paper-colored text on plum is about 8:1. The 3px plum focus ring on paper is well above 3:1. */
+:root {
+  --paper: #f7f4ec;
+  --paper-raised: #fffdf7;
+  --ink: #292331;
+  --ink-soft: #4a423b;
+  --plum: #5b2a6e;
+  --plum-dark: #431d52;
+  --rule: #c7bfb1;
+  --font-serif: 'Iowan Old Style', 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+html, body { margin: 0; background: var(--paper); }
+
+.gic-app {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.5;
+  min-height: 100vh;
+  padding: clamp(16px, 4vw, 54px);
+  box-sizing: border-box;
+}
+.gic-main { max-width: 1100px; margin: 0 auto; }
+
+.gic-app h1, .gic-app h2 { font-family: var(--font-serif); font-weight: 700; line-height: 1.15; margin: 0 0 8px; }
+.gic-app h1 { font-size: clamp(28px, 5vw, 44px); letter-spacing: 0.01em; }
+.gic-app h2 { font-size: clamp(20px, 3vw, 26px); }
+.gic-app h1:focus { outline: none; }
+.gic-app h1:focus-visible { outline: 3px solid var(--plum); outline-offset: 4px; }
+.gic-app p { margin: 0 0 12px; }
+.gic-lede { font-family: var(--font-serif); font-size: 18px; max-width: 60ch; color: var(--ink-soft); }
+.gic-app a { color: var(--plum); text-decoration: underline; text-underline-offset: 3px; }
+
+/* Controls */
+.gic-app button, .gic-app .gic-button {
+  font: inherit;
+  color: var(--ink);
+  padding: 10px 16px;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  background: var(--paper-raised);
+  cursor: pointer;
+  display: inline-block;
+  margin: 0 8px 8px 0;
+  min-height: 44px;
+  box-sizing: border-box;
+}
+.gic-app button:hover:not(:disabled) { background: #efe4c8; }
+.gic-app button:disabled { opacity: 0.55; cursor: not-allowed; }
+.gic-app .gic-primary, .gic-app .card-printer__button {
+  background: var(--plum);
+  border-color: var(--plum);
+  color: var(--paper-raised);
+  font-weight: 700;
+}
+.gic-app .gic-primary:hover:not(:disabled), .gic-app .card-printer__button:hover:not(:disabled) { background: var(--plum-dark); }
+.gic-app button:focus-visible,
+.gic-app a:focus-visible,
+.gic-app input:focus-visible + .gic-button,
+.gic-app [tabindex]:focus-visible {
+  outline: 3px solid var(--plum);
+  outline-offset: 3px;
+}
+.gic-app .gic-file { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; }
+
+/* Messages. Problems use a dashed border plus text, never color alone. */
+.gic-app .gic-problem { border: 2px dashed var(--ink); background: var(--paper-raised); padding: 10px 12px; margin: 0 0 12px; }
+
+/* The cut-paper cover and both specimen thumbnails are local assets. */
+.reader-cover {
+  display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(190px, 1fr);
+  position: relative; isolation: isolate; overflow: hidden;
+  align-items: center; gap: 24px; padding: clamp(24px, 5vw, 64px);
+  background: #37273e; color: #fff7e9; border-radius: 20px;
+}
+.reader-cover__copy { z-index: 1; }
+.reader-cover h1 { max-width: 10ch; font-size: clamp(44px, 6vw, 80px); line-height: .98; letter-spacing: -.055em; }
+.reader-cover .gic-lede { color: #eee2e8; font: inherit; max-width: 42ch; margin: 18px 0 24px; }
+.reader-cover small { display: block; margin-top: 10px; font-size: 13px; color: #e0d4dd; }
+.gic-secondary { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 18px; }
+.gic-secondary button { border: 0; background: #f4dc9d; color: #302434; font-weight: 650; margin: 0; }
+.gic-secondary button:hover:not(:disabled) { background: #ffeabe; }
+.gic-secondary a { color: #fff5e3; text-underline-offset: 4px; }
+.reader-cover :focus-visible { outline-color: #ffe1a9 !important; }
+.reader-art { display: grid; place-items: center; position: relative; align-self: stretch; }
+.reader-art::before {
+  content: ''; position: absolute; inset: -64px -64px -64px 0; z-index: -1;
+  background-image: radial-gradient(#816581 1px, transparent 1.5px);
+  background-size: 15px 15px; mask-image: linear-gradient(90deg, transparent, black);
+}
+.reader-ticket {
+  position: relative; width: min(80%, 225px); aspect-ratio: 1.36; transform: rotate(9deg);
+  display: grid; place-items: center; background: #f4dc9d; border: 1px solid #e2c382;
+  box-shadow: -8px 8px 0 #af8d9e, -10px 11px 0 #241a2a;
+}
+.reader-ticket::before, .reader-ticket::after {
+  content: ''; position: absolute; left: 4%; right: 4%; height: 8%;
+  background: radial-gradient(circle, #5d485b 28%, transparent 35%) left center / 7% 100% repeat-x;
+}
+.reader-ticket::before { top: 2%; } .reader-ticket::after { bottom: 2%; }
+.reader-ticket__stencil { width: 55%; display: grid; grid-template-columns: repeat(11, 1fr); gap: 2px; }
+.reader-ticket__stencil i { aspect-ratio: 1; border-radius: 2px; }
+.reader-ticket__stencil .punched { background: #4d3553; }
+.gic-app .gic-choose { font-size: clamp(24px,3vw,34px); letter-spacing: -.035em; margin: 32px 0 14px; }
+.gic-cards { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+.gic-app button.gic-card {
+  display: grid; grid-template-columns: minmax(92px,30%) 1fr; gap: clamp(14px,2vw,24px);
+  align-items: center; width: 100%; text-align: left; margin: 0; padding: 12px;
+  border: 1px solid var(--rule); border-radius: 14px; background: var(--paper-raised);
+}
+.gic-app button.gic-card:hover:not(:disabled) { border-color: var(--plum); background: #fff; box-shadow: 0 3px 14px #34223b14; }
+.gic-card__preview { display: grid; place-items: center; background: #e4d9e7; padding: 12%; border-radius: 8px; }
+.gic-card__preview--corrected { background: #e5e4ce; }
+.gic-card__img { display: block; width: 100%; height: auto; border-radius: 2px; box-shadow: 1px 3px 6px #30223525; }
+.gic-card__copy { display: grid; gap: 5px; }
+.gic-card__name { font: 700 clamp(19px,2.2vw,27px)/1.12 var(--font-serif); letter-spacing: -.025em; }
+.gic-card__program { color: var(--ink-soft); font-size: 14px; }
+.gic-card__cta { font-size: 14px; font-weight: 650; color: var(--plum); }
+.gic-card__cta span { padding-left: 4px; }
+.gic-source { display: inline-block; max-width: 100%; overflow-wrap: anywhere; border-left: 3px solid var(--plum); padding: 5px 12px; color: var(--ink-soft); }
+.gic-back { margin-top: 20px; }
+@media (max-width: 640px) {
+  .reader-cover { grid-template-columns: 1fr; padding: 24px 19px; border-radius: 14px; }
+  .reader-cover h1 { max-width: 68%; font-size: clamp(36px,8vw,48px); }
+  .reader-art { position: absolute; width: 25%; height: 65px; right: 5%; top: 24px; }
+  .reader-art::before { display: none; }
+  .reader-ticket { width: 95%; }
+  .reader-ticket__stencil { gap: 1px; }
+  .reader-cover .gic-lede { margin: 14px 0; }
+  .reader-cover small { font-size: 12px; }
+  .gic-app .gic-choose { margin-top: 22px; }
+  .gic-cards { gap: 10px; }
+}
+/* Corner selection: photo beside the instructions on wide screens, stacked on narrow ones. */
+.gic-corners {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 360px);
+  grid-template-rows: auto auto auto 1fr;
+  grid-template-areas: 'photo problem' 'photo instr' 'photo actions' 'photo adjust';
+  column-gap: 24px;
+  align-items: start;
+}
+.gic-corners button { margin: 0; }
+.gic-corners__problem { grid-area: problem; margin-bottom: 12px; }
+.gic-corners__instr { grid-area: instr; }
+.gic-corners__photo { grid-area: photo; }
+.gic-corners__actions { grid-area: actions; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.gic-corners__adjust { grid-area: adjust; }
+.gic-instruction { font-family: var(--font-serif); font-size: 22px; font-weight: 700; line-height: 1.25; margin: 0 0 4px; }
+.gic-corners__hint { color: var(--ink-soft); margin: 0 0 12px; min-height: 1.5em; }
+.gic-corners__mode { font-weight: 700; margin: 0 0 8px; }
+.gic-corners__adjust-buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 12px; }
+.gic-corners__adjust-label { font-weight: 700; }
+.gic-app button[aria-pressed='true'] { background: var(--ink); color: var(--paper-raised); }
+.gic-corners__help { margin-bottom: 12px; }
+.gic-corners__help summary { cursor: pointer; font-weight: 700; padding: 6px 0; }
+
+.gic-photo {
+  position: relative;
+  width: 100%;
+  aspect-ratio: var(--gic-photo-ratio, 4 / 3);
+  max-width: calc(78vh * var(--gic-photo-aspect, 1.3333));
+  touch-action: none;
+  background: #fff;
+  box-shadow: 0 0 0 1px var(--rule), 0 5px 20px #30223512;
+  box-sizing: border-box;
+}
+.gic-photo__layer { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.gic-photo__cursor { pointer-events: none; }
+.gic-loupe { position: absolute; width: 120px; height: 120px; border: 2px solid #000; outline: 2px solid #fff; pointer-events: none; }
+
+@media (max-width: 760px) {
+  .gic-corners {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    grid-template-areas: 'problem' 'instr' 'photo' 'actions' 'adjust';
+  }
+  .gic-corners__instr {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: var(--paper);
+    border-bottom: 2px solid var(--ink);
+    padding: 6px 0 4px;
+    margin-bottom: 8px;
+  }
+  .gic-instruction { font-size: 19px; }
+  .gic-corners__hint { margin-bottom: 4px; min-height: 0; }
+  .gic-corners__photo { margin-bottom: 12px; }
+  .gic-corners__actions {
+    position: sticky;
+    bottom: 0;
+    z-index: 5;
+    background: var(--paper);
+    border-top: 2px solid var(--ink);
+    padding: 8px 0;
+    margin-bottom: 8px;
+  }
+  /* One compact row, so the photo fits between the two sticky bars at 360 x 640. */
+  .gic-corners__actions { flex-wrap: nowrap; gap: 6px; }
+  .gic-corners__actions button { flex: 1 1 0; padding: 6px 4px; line-height: 1.2; font-size: 15px; }
+  .gic-corners__actions .gic-primary { flex-grow: 1.4; }
+  /* Cap the photo height so it never slides under the sticky bars (about 290px of other content). */
+  .gic-photo {
+    max-width: calc((100vh - 290px) * var(--gic-photo-aspect, 1.3333));
+    max-width: calc((100svh - 290px) * var(--gic-photo-aspect, 1.3333));
+    min-width: min(100%, 200px);
+  }
+}
+
+/* Results: photo beside the program on wide screens, stacked (program, actions, photo, rows) on narrow ones. */
+.gic-results {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 420px);
+  grid-template-rows: auto auto 1fr;
+  grid-template-areas: 'photo summary' 'photo actions' 'photo rows';
+  column-gap: 24px;
+  align-items: start;
+}
+.gic-results button { margin: 0; }
+.gic-results__summary { grid-area: summary; }
+.gic-results__actions { grid-area: actions; display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 16px; }
+.gic-results__photo { grid-area: photo; }
+.gic-results__rows { grid-area: rows; }
+.gic-results h3 { font-family: var(--font-sans); font-size: 17px; margin: 0 0 6px; }
+.gic-results__headline { font-weight: 700; margin: 0 0 8px; }
+.gic-results__canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--gic-photo-ratio, 1 / 1);
+  border: 0; box-shadow: 0 0 0 1px var(--rule);
+  background: #fff;
+}
+.gic-results__rectified { width: 340px; max-width: 100%; aspect-ratio: 1 / 1; margin-top: 12px; }
+.gic-results__legend { margin: 8px 0; font-size: 14px; }
+.gic-results__detail { margin: 0 0 8px; padding: 6px 10px; border-left: 4px solid var(--ink); background: var(--paper-raised); }
+.gic-results__detail p { margin: 4px 0 0; }
+.gic-results__change, .gic-results__notice {
+  border: 2px dashed var(--ink);
+  background: var(--paper-raised);
+  padding: 8px 10px;
+  margin: 0 0 8px;
+}
+.gic-results__change { font-weight: 700; }
+.gic-program {
+  list-style: none;
+  margin: 0 0 12px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.gic-program__step {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 700;
+  padding: 6px 12px;
+  border: 1px solid #d9ccdb;
+  border-radius: 8px;
+  background: #f1e8f0;
+}
+.gic-attention { margin: 0 0 8px; }
+.gic-attention ul, .gic-rowlist { list-style: none; margin: 0; padding: 0; }
+.gic-attention li { margin: 0 0 8px; }
+.gic-app .gic-rowlist__button { display: block; width: 100%; text-align: left; margin: 0 0 4px; }
+
+@media (max-width: 760px) {
+  .gic-results {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    grid-template-areas: 'summary' 'actions' 'photo' 'rows';
+  }
+  .gic-results__actions { margin-bottom: 12px; }
+  .gic-results__actions .gic-primary { flex: 1 1 100%; }
+  .gic-results__photo { margin-bottom: 16px; }
+  .gic-program__step { font-size: 19px; padding: 4px 10px; }
+}
+
+@media (max-width: 640px) {
+  .gic-app { padding: 12px; }
+  .gic-cards { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media print {
+  .gic-app { background: #fff; color: #000; padding: 0; min-height: 0; }
+  .gic-main { max-width: none; margin: 0; }
+  .gic-app .gic-noprint { display: none; }
+}

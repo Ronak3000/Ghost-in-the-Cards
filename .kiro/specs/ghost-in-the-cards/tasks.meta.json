@@ -1,0 +1,475 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Scaffold the project and Kiro artifacts": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883056565
+      },
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883323819
+      }
+    ],
+    "1.1 Scaffold the Vite, React, TypeScript, Vitest, and fast-check project": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883337389
+      }
+    ],
+    "1.2 Add the root MIT license": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883342464
+      }
+    ],
+    "1.3 Write the Kiro steering document": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883343415
+      }
+    ],
+    "1.4 Create the test hook in the installed Kiro version's hook format": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883344385
+      }
+    ],
+    "1.5 Create the Build_Notes file early": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883344826
+      }
+    ],
+    "2.1 Implement branded types, domain types, and the scale module": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883365167
+      },
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883457343
+      }
+    ],
+    "2. Define shared types and image scale handling": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883457427
+      }
+    ],
+    "3.1 Implement `CARD_LAYOUT` in `src/card/cardLayout.ts`": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883473261
+      },
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883573274
+      }
+    ],
+    "5.1 Implement `homography.ts`, `aligner.ts`, and `rescaleMapping`": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883473757
+      },
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883574193
+      }
+    ],
+    "7.1 Implement shared pixel sampling utilities": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883473856
+      },
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883574939
+      }
+    ],
+    "3. Implement the Card_Layout": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883573351
+      }
+    ],
+    "5. Implement the Aligner and homography": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883574249
+      }
+    ],
+    "4.1 Implement `renderWorksheet` for the card only": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883581207
+      },
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883796062
+      }
+    ],
+    "6.1 Implement the pixel-buffer card renderer with transforms": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883582205
+      },
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883797103
+      }
+    ],
+    "7.2 Implement the four geometry checks": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883583233
+      },
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883798067
+      }
+    ],
+    "8.1 Implement Choice classification": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883584253
+      },
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883799107
+      }
+    ],
+    "8.2 Implement row validation": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883584677
+      },
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883799438
+      }
+    ],
+    "4.2 Add the print-card page and control": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883806852
+      },
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795884111800
+      }
+    ],
+    "6.3 Generate the Sample_Card and Corrected_Card fixtures": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883807914
+      },
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795884112098
+      }
+    ],
+    "7.3 Implement the Top_Indicator check and `validateCorners`": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883808909
+      },
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795884112715
+      }
+    ],
+    "8.3 Implement `decode(image, alignmentInputs)`": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883809865
+      },
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795884113695
+      }
+    ],
+    "9.1 Implement `highlighter.ts`": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795883810275
+      },
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795884114283
+      }
+    ],
+    "4. Implement the Card_Printer and printable card": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795884111928
+      }
+    ],
+    "7. Implement Corner_Validation": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795884112809
+      }
+    ],
+    "8. Implement the Decoder": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795884113796
+      }
+    ],
+    "9. Implement the Highlighter": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795884114371
+      }
+    ],
+    "6.2 Implement the fast-check generators": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795884119820
+      },
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050193147
+      },
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050308386
+      }
+    ],
+    "10.1 Implement image loading and upload error handling": [
+      {
+        "executionId": "6b772c9b-95a0-4ed2-80f7-ceab0292885b",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1795884120370
+      },
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050179537
+      }
+    ],
+    "6. Build the generated fixtures": [
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050308846
+      }
+    ],
+    "10.2 Implement the Corner_Tap_Fallback component": [
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050316999
+      },
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050541487
+      }
+    ],
+    "10.4 Implement the corner submission flow": [
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050317807
+      },
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050542322
+      }
+    ],
+    "10.5 Implement the Diagnostic_Screen": [
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050318962
+      },
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050542787
+      }
+    ],
+    "10.3 Add keyboard nudging and the zoomed loupe": [
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050549201
+      },
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050689921
+      }
+    ],
+    "10.6 Wire the first screen in `App.tsx`": [
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050549566
+      },
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050690462
+      }
+    ],
+    "10.9 Write the bundled demo pair and tap-driven decode tests (mandatory, never deferred)": [
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050695684
+      },
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050931572
+      }
+    ],
+    "10. Build the input flow and Diagnostic_Screen": [
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050931874
+      }
+    ],
+    "11. Verify the test hook with a real edit": [
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796050939178
+      },
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796051018126
+      }
+    ],
+    "12. Checkpoint - Milestone 1 automated tests": [
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796051024380
+      },
+      {
+        "executionId": "979e7b64-a355-4cdd-a9d2-f3c2c9e42591",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796051220571
+      }
+    ],
+    "10.11 Card selection home screen and visual design system": [
+      {
+        "executionId": "980d4c66-924b-44b9-9a77-399a79da1698",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796052830359
+      },
+      {
+        "executionId": "980d4c66-924b-44b9-9a77-399a79da1698",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796053226488
+      }
+    ],
+    "10.12 Fix the corner-selection flow": [
+      {
+        "executionId": "980d4c66-924b-44b9-9a77-399a79da1698",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796053231025
+      },
+      {
+        "executionId": "980d4c66-924b-44b9-9a77-399a79da1698",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796053880183
+      }
+    ],
+    "10.13 Redesign the results screen": [
+      {
+        "executionId": "980d4c66-924b-44b9-9a77-399a79da1698",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796053884813
+      },
+      {
+        "executionId": "980d4c66-924b-44b9-9a77-399a79da1698",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796054321610
+      }
+    ],
+    "10.14 Regression tests, browser verification, and build notes": [
+      {
+        "executionId": "980d4c66-924b-44b9-9a77-399a79da1698",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796054327196
+      },
+      {
+        "executionId": "980d4c66-924b-44b9-9a77-399a79da1698",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796055639243
+      }
+    ],
+    "10.15 Reproduce the demo mistake and the scanner cases through the user's upload path (no detector or classifier fixes in this task)": [
+      {
+        "executionId": "c029ff28-f1d0-49e6-b18a-d2176972bcc4",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796224217700
+      },
+      {
+        "executionId": "c029ff28-f1d0-49e6-b18a-d2176972bcc4",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796228822296
+      }
+    ],
+    "10.16 Fix the reproduced detection, alignment, and classification failures": [
+      {
+        "executionId": "c029ff28-f1d0-49e6-b18a-d2176972bcc4",
+        "chatSessionId": "sess_6c99344f-7300-4921-b92b-482541824c33",
+        "timestamp": 1796228828993
+      }
+    ]
+  }
+}

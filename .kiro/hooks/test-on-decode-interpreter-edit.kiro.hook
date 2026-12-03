@@ -1,0 +1,14 @@
+﻿{
+  "enabled": true,
+  "name": "Run tests on decoder/interpreter edits",
+  "description": "Runs npm test when files under src/decode/ or src/interpreter/ are edited.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "pattern": "src/decode/**/*,src/interpreter/**/*"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A file under src/decode/ or src/interpreter/ was edited. Run `npm test` (vitest run) in the project root, report the pass/fail result and any failing test names, and do not change any code."
+  }
+}
